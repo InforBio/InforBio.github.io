@@ -26,8 +26,10 @@ website:
             href: content/iot_r_scrnaseq.qmd
           - text: "IOT Bulk RNAseq"
             href: content/iot_bulk_rnaseq.qmd
-          - text: "2-Day R training"
+          - text: "Level-up your analyses with R"
             href: content/r2d_training.qmd
+          - text: "Free Galaxy Day"
+            href: content/free_galaxy_day.qmd
       - href: content/short_lectures.qmd
         text: "Mini-Talk Series"
       # - text: "News"
