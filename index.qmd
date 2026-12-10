@@ -8,7 +8,7 @@ title: "About Us"
 We provide biological researchers with statistical and bioinformatics expertise, analysis tools, and high performance computing resources.
 Our team covers a broad range of applications, with specific core expertise in transcriptomics and epigenetics.
 
-## Members
+## Current Members
 
 - [Lorette Noiret](https://github.com/NoiretLorette) - Scientific Head
 - [Naïra Naouar](https://github.com/NairaNaouar) - Operation Manager
