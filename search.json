@@ -53,7 +53,7 @@
     "href": "content/r2d_training.html",
     "title": "Level-up your analyses with R",
     "section": "",
-    "text": "The InforBio platform offers a short in-person R training course, taught in English, designed to refresh core skills and help you level up your coding. It also provides a foundation for further training, such as scRNAseq data analysis.\n\n\n\n\n\n\nParticipants should have some prior experience with R, as the training assumes familiarity with the basics.\n\n\n\nThe training will take place from 24 to 26 February 2027, with the following planned topics:\n\nQuarto and good practices, including working with remote servers\nR essentials: data frame manipulation and file path management\nDescriptive statistics and data visualization with ggplot2\nPrincipal component analysis (PCA) and clustering\nBring your own data: an optional hands-on session on Friday afternoon\n\nThe training will be limited to a maximum of 20 participants.\nRegistration fees:\n\nIBPS/SU students: €180\nIBPS/SU staff (researchers, postdocs, engineers, etc.): €360\nExternal academic participants: €500\nIndustry/private sector participants: €1200\n\nYou can register via this form."
+    "text": "The InforBio platform offers a short in-person R training course, taught in English, designed to refresh core skills and help you level up your coding. It also provides a foundation for further training, such as scRNAseq data analysis.\n\n\n\n\n\n\nParticipants should have some prior experience with R, as the training assumes familiarity with the basics.\n\n\n\nThe training will take place from 24 to 26 February 2027, with the following planned topics:\n\nQuarto and good practices, including working with remote servers\nR essentials: data frame manipulation and file path management\nDescriptive statistics and data visualization with ggplot2\nPrincipal component analysis (PCA) and clustering\nBring your own data: an optional hands-on session on Friday afternoon\n\nRegistration fees:\n\nIBPS/SU students: €180\nIBPS/SU staff (researchers, postdocs, engineers, etc.): €360\nExternal academic participants: €500\nIndustry/private sector participants: €1200\n\nPlaces are limited, so early registration is encouraged.\nYou can register via this form."
   },
   {
     "objectID": "content/what_is_iot.html",
@@ -88,7 +88,7 @@
     "href": "content/free_galaxy_day.html",
     "title": "Free Galaxy Day",
     "section": "",
-    "text": "On Tuesday, 23 February 2027, join us for a hands-on introduction to Galaxy, with practical sessions on bulk RNA-seq data alignment and analysis.\nThe training will be conducted in English and is limited to 20 participants.\nRegistration: Please register using this form."
+    "text": "On Tuesday, 23 February 2027, join us for a hands-on introduction to Galaxy, with practical sessions on bulk RNA-seq data alignment and analysis.\nThe training will be conducted in English and places are limited.\nRegistration: Please register using this form."
   },
   {
     "objectID": "content/news.html",
