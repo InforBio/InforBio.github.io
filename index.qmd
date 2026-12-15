@@ -16,7 +16,7 @@ Our team covers a broad range of applications, with specific core expertise in t
 - [Abdel Mounim Essabbar](https://github.com/mouneem) - Research Fellow 
 - [Ivain Raslain](https://github.com/ivain-r) - PhD Student
 - [Joe Ueda](https://github.com/jueda99) - Bioinformatician
-- [Mickael Orgeur]() - Bioinformatician
+- [Mickael Orgeur](https://github.com/morgeur) - Bioinformatician
 
 
 ## Contact Us
