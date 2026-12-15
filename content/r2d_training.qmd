@@ -22,7 +22,7 @@ The training will be limited to a maximum of **20 participants**.
 Registration fees:
 
 - IBPS/SU students: €180
-- IBPS/SU staff (researchers, postdocs, engineers, *etc.*): €330
+- IBPS/SU staff (researchers, postdocs, engineers, *etc.*): €360
 - External academic participants: €500
 - Industry/private sector participants: €1200
 
