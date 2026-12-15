@@ -3,38 +3,43 @@ title: "Mini-Talk Series"
 toc: false
 ---
 
-The InforBio platform offers a series of **online** mini-talks (maximum 30 minutes) on tools and best practices in bioinformatics and biostatistics.
+The InforBio platform offers a series of **online mini-talks** (up to 30 minutes) covering tools and best practices in bioinformatics and biostatistics.
+Since 2026, this series has been co-organized with the [ABiMS](https://abims.sb-roscoff.fr) and [CAIBI](https://crcordeliers.fr/caibi/) platforms,
+both part of the Sorbonne University Alliance.
 
 These mini-talks take place on **Tuesday mornings at 9:30 a.m**.
 
 We'd love for you to join us, learn and share together, and grow with the community!
 
 
-### Season 2026
+### Spring 2027 season
 
-The new season of mini-talks will start in September 2026, co-organized by 3 Sorbonne University bioinformatics platforms: [InforBio](https://inforbio.github.io/)(IBPS), [ABiMS](https://abims.sb-roscoff.fr) (Roscoff) and [CAIBI](https://crcordeliers.fr/caibi/) (CRC).
+The next series of mini-talks is planned for **March 2027**, with topics under consideration including:
 
-#### Autumn program
+- Introduction to Galaxy
+- Exploring public biological databases: ENA, GEO and SRA
+- Sharing and depositing research data: available repositories and a practical introduction to MADBOT
+- Introduction to Visual Studio Code (VS Code)
+- AI-assisted coding: tools, workflows and MCP
 
-- 08/09: The IFB tools (@Naïra Naouar, InforBio)
-- 15/09: Project Management (@Ivain Raslain, InforBio)
-- 29/09: Coding with AI (@Clarice Greoneveld, CAIBI)
-- 06/10: Git for Beginners (@Charlotte Berthelier, ABiMS)
-- 13/10: Statistic Decision Tree (@Lorette Noiret, InforBio)
-
-Join us with this link: <https://visio.numerique.gouv.fr/inx-fnwl-mqe>
-
-
-#### Spring program
-
-Coming soon!
+**Dates and programme to be confirmed.** Stay tuned for more details!
 
 ---
 
-Previous mini-talks:
+### Previous mini-talks
 
-- 30/09/2025: The IFB tools for biological data analysis (@Naïra Naouar)
-- 07/10/2025: Introduction to R & RStudio (@Lijiao Ning)
-- 14/10/2025: Best practices in data science project management (@Ivain Raslain)
-- 04/11/2025: Principal Component Analysis (PCA) (@Lorette Noiret)
-- 18/11/2025: Introduction to cell segmentation (@Abdelmounim Essabbar)
+#### Season fall 2026
+
+- 08/09/2026: The IFB tools (@Naïra Naouar, InforBio)
+- 15/09/2026: Project Management (@Ivain Raslain, InforBio)
+- 29/09/2026: Coding with AI (@Clarice Greoneveld, CAIBI)
+- 06/10/2026: Git for Beginners (@Charlotte Berthelier, ABiMS)
+- 13/10/2026: Statistic Decision Tree (@Lorette Noiret, InforBio)
+
+#### Season fall 2025
+
+- 30/09/2025: The IFB tools for biological data analysis (@Naïra Naouar, InforBio)
+- 07/10/2025: Introduction to R & RStudio (@Lijiao Ning, InforBio)
+- 14/10/2025: Best practices in data science project management (@Ivain Raslain, InforBio)
+- 04/11/2025: Principal Component Analysis (PCA) (@Lorette Noiret, InforBio)
+- 18/11/2025: Introduction to cell segmentation (@Abdelmounim Essabbar, InforBio)

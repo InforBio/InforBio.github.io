@@ -1,0 +1,12 @@
+---
+title: "Free Galaxy Day"
+format: html
+---
+
+On **Tuesday, 23 February 2027**, join us for a hands-on introduction to **Galaxy**, with practical sessions on **bulk RNA-seq data alignment and analysis**.
+
+The training will be conducted **in English** and is limited to **20 participants**.
+
+**Registration:** Please register using [this form](https://grist.numerique.gouv.fr/o/inforbio/forms/uNMBkMpCm4GDegpShCr8gP/62).
+
+<!-- **Registration is now closed.** -->

@@ -15,3 +15,4 @@
 /renv
 .Rprofile
 renv.lock
+**/*.quarto_ipynb

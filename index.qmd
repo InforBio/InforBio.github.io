@@ -16,17 +16,14 @@ Our team covers a broad range of applications, with specific core expertise in t
 - [Abdel Mounim Essabbar](https://github.com/mouneem) - Research Fellow 
 - [Ivain Raslain](https://github.com/ivain-r) - PhD Student
 - [Joe Ueda](https://github.com/jueda99) - Bioinformatician
+- [Mickael Orgeur](https://github.com/morgeur) - Bioinformatician
 
 
 ## Contact Us
 
 Have a question or a project to discuss? You can reach us directly by email:
 
-```{=html}
-<a class="contact-email" href="#">[email]</a><noscript>inforbio [at] sorbonne-universite [dot] fr</noscript>
-```
-
-<br>
+![](images/email_inforbio.png){width=300px}
 
 **Address:**
 Institut de Biologie Paris-Seine,
@@ -34,16 +31,3 @@ Bâtiment B, 7e étage, porte 725,
 7-9 Quai St Bernard
 
 ![](images/plan-campus-PMC-1.png){width=500px}
-
-<!-- 
-to create a google formula for the contact
-
-nom/prenom:
-lab / structure / organisme (optionel)
-type de demande (memu deroulant): formation, infrastructure, collaboration, etc.
-description/message
-votre mail: -->
-
-<!-- {data-icon=laptop} service
-{data-icon=graduation-cap} trainings
-icon storage pour serveur de stockage -->
