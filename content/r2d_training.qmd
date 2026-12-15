@@ -17,7 +17,6 @@ The training will take place from **24 to 26 February 2027**, with the following
 - **Principal component analysis (PCA) and clustering**
 - **Bring your own data:** an optional hands-on session on Friday afternoon
 
-The training will be limited to a maximum of **20 participants**.
 
 Registration fees:
 
@@ -25,6 +24,8 @@ Registration fees:
 - IBPS/SU staff (researchers, postdocs, engineers, *etc.*): €360
 - External academic participants: €500
 - Industry/private sector participants: €1200
+
+**Places are limited, so early registration is encouraged.**
 
 You can register via this [form](https://grist.numerique.gouv.fr/o/inforbio/forms/wZQkudEvFAVAVWpuTkBp3B/6).
 
